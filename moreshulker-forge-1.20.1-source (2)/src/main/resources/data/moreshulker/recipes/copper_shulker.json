@@ -1,0 +1,20 @@
+{
+  "type": "moreshulker:upgrade",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "moreshulker:wooden_shulker"
+    }
+  },
+  "result": {
+    "item": "moreshulker:copper_shulker"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "moreshulker:block/iron_shulker_top",
+    "side": "moreshulker:block/iron_shulker_side",
+    "bottom": "moreshulker:block/iron_shulker_bottom"
+  }
+}

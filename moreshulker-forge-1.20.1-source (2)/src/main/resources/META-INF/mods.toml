@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="moreshulker"
+version="1.0.0"
+displayName="More Shulker"
+logoFile="logo.png"
+authors="Unknwon Mcpe & Khushal"
+description="Seven tiers of upgradeable shulker boxes."
+[[dependencies.moreshulker]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.moreshulker]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

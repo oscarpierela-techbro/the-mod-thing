@@ -1,0 +1,20 @@
+{
+  "type": "moreshulker:upgrade",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:emerald"
+    },
+    "P": {
+      "item": "moreshulker:diamond_shulker"
+    }
+  },
+  "result": {
+    "item": "moreshulker:emerald_shulker"
+  }
+}
